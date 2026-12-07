@@ -5,6 +5,11 @@ Demand-weighted public waste bin placement using geospatial analysis and the Max
 
 서울 마포구의 생활인구, 상업시설, 관광시설과 기존 가로쓰레기통 위치를 결합하여 제한된 신규 설치 예산에서 잠재 수요의 접근성을 최대화하는 입지를 선정한다. 
 
+## Research report
+
+- [최종 연구 보고서 (PDF)](MapoGU-Waste-Bin-Optimization-Report.pdf) — 23페이지, 연구 방법론·실험 결과·핵심 코드 부록.
+- [편집용 HTML 원본](src/MapoGU-Waste-Bin-Optimization-Report.html) — 보고서 백업 및 PDF 재생성용. GitHub의 HTML 소스 보기에서 다운로드한 뒤 브라우저로 열 수 있다.
+
 ## Key results
 
 2026년 9–11월(91일), 250m 격자 444개, 신규 후보지 1,038곳을 대상으로 분석했다. 기준 조건은 서비스 반경 200m, 신규 설치 최대 30곳이다.
