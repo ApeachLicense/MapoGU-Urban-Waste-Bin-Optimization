@@ -3,7 +3,7 @@
 **공공데이터 기반 마포구 가로쓰레기통 입지 분석**  
 Demand-weighted public waste bin placement using geospatial analysis and the Maximal Covering Location Problem (MCLP).
 
-서울 마포구의 생활인구, 상업시설, 관광시설과 기존 가로쓰레기통 위치를 결합하여 제한된 신규 설치 예산에서 잠재 수요의 접근성을 최대화하는 입지를 선정한다. R–Py 컴퓨팅 기말 프로젝트에서 출발한 공공데이터 분석 연구다.
+서울 마포구의 생활인구, 상업시설, 관광시설과 기존 가로쓰레기통 위치를 결합하여 제한된 신규 설치 예산에서 잠재 수요의 접근성을 최대화하는 입지를 선정한다. 
 
 ## Key results
 
