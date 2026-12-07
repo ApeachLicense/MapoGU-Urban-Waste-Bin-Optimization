@@ -1,0 +1,39 @@
+{
+  "study_area": "Mapo-gu, Seoul",
+  "candidate_pilot": "Mapo-gu",
+  "district_code": "11440",
+  "candidate_min_clearance_m": 15,
+  "period_candidate": {
+    "start": "2026-09-01",
+    "end": "2026-11-30"
+  },
+  "grid_size_m": 250,
+  "metric_crs_candidate": "EPSG:5179",
+  "service_radius_m": [
+    100,
+    200,
+    300
+  ],
+  "new_bin_budget": [
+    0,
+    10,
+    30,
+    50,
+    100,
+    200
+  ],
+  "demand_weights": {
+    "population": 0.3333333333333333,
+    "food": 0.3333333333333333,
+    "convenience": 0.3333333333333333
+  },
+  "tourism_lambda": [
+    0,
+    0.5,
+    1
+  ],
+  "random_seed": 42,
+  "random_repeats": 30,
+  "solver_time_limit_s": 30,
+  "status": "pilot experiments; candidate sites require field verification"
+}
