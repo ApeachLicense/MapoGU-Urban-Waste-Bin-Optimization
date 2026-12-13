@@ -20,12 +20,17 @@ Demand-weighted public waste bin placement using geospatial analysis and the Max
 | Population | 73.1% | 164.8m | 84.5% |
 | Distance | 76.1% | 147.4m | 85.7% |
 | Gap Index | 74.0% | 158.0m | 87.5% |
+| Greedy MCLP | 92.7% | 126.8m | 98.4% |
 | **MCLP** | **93.0%** | **125.6m** | **98.4%** |
 
 - 기존 시설 대비 수요 가중 커버율 **+22.5%p**.
 - 200m 기준 신규 10/30/50개 예산의 커버율: 83.6% / 93.0% / 94.8%.
 - 서비스 반경 100/200/300m, 30개 예산에서 각각 56.8% / 93.0% / 99.0%.
 - 기존 시설을 최신 대장과 매칭된 마포구 좌표 146곳으로 제한하여 재최적화했을 때 91.1%의 커버율을 기록했으며, 기준 후보 30곳 중 24곳이 유지되었다.
+- Greedy 배치는 MCLP보다 0.2%p 낮을 뿐이다. 개선의 대부분은 이미 커버된 수요를 빼고 다음 위치를 고르는 데서 나온다.
+- 200m 후보 풀 상한은 94.8%(54곳에서 도달)이며, 30곳이 달성 가능한 개선 폭의 92%를 확보한다.
+- 수요 가중치·관광 계수·주간(09–21시) 생활인구·로그 정규화로 수요 정의를 바꿔도 기준 30곳의 손실은 0.42%p 이하다.
+- 25m 하위 격자로 평가하면 MCLP 커버율은 85.8%(개선 +17.1%p)로 낮아지고, 하위 격자로 최적화한 해와 같은 정류소는 11곳이다. 결과는 개별 정류소보다 설치 권역으로 해석한다.
 
 위 수치는 원래 연구의 기록된 실험 결과이며 실제 거리 쓰레기 감소율이나 현장 설치 효과를 나타내지 않는다.
 
@@ -100,6 +105,8 @@ Set the public data portal Decoding key in `DATA_GO_KR_API_KEY` locally. Do not 
 .\.venv\Scripts\python.exe -m src.prepare_spatial
 .\.venv\Scripts\python.exe -m src.run_experiments
 .\.venv\Scripts\python.exe -m src.run_inventory_sensitivity
+.\.venv\Scripts\python.exe -m src.run_extensions
+.\.venv\Scripts\python.exe -m src.plot_extensions
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
@@ -123,7 +130,7 @@ requirements.txt
 
 - 생활인구와 상점 수는 실제 쓰레기 발생량이 아닌 잠재 수요 대리변수다. 비식별 인구와 일부 외국인 집단의 누락이 있다.
 - 기존 시설 위치와 상가·관광 데이터의 기준일이 다르다. 최신 대장과의 대조는 일부 시설의 좌표만 확인한다.
-- 250m 격자 대표점과 직선거리 기반 접근성은 실제 보행 경로 및 장애물을 반영하지 않는다.
+- 250m 격자 대표점과 직선거리 기반 접근성은 실제 보행 경로 및 장애물을 반영하지 않는다. 하위 격자 평가는 격자 안 수요가 균등하다고 가정한다.
 - 후보지는 현장 설치 가능성이 확정된 지점이 아니며 설치·수거 비용, 용량, 보행 안전과 허가를 검토해야 한다.
 - 가중치별 커버율은 분모가 달라 직접적인 성능 순위로 해석하지 않는다.
 
