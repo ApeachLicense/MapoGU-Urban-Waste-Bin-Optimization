@@ -1,4 +1,4 @@
-"""Figures for the extended checks (run after run_experiments and run_extensions)."""
+"""Coverage curves with the greedy baseline and the grid vs sub-grid site map."""
 import json
 
 import geopandas as gpd
@@ -43,7 +43,7 @@ def coverage_curves(config, results, output):
     axes[0].set_ylabel("Demand-weighted coverage")
     fig.legend(*axes[0].get_legend_handles_labels(), loc="outside lower center", ncols=7,
                frameon=False, fontsize=9)
-    fig.savefig(output / "coverage_curves_v2.png", dpi=180, bbox_inches="tight")
+    fig.savefig(output / "coverage_curves.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -81,7 +81,7 @@ def aggregation_map(processed, output):
 
 def main():
     config = json.loads((ROOT / "config" / "experiment.json").read_text(encoding="utf-8"))
-    output = ROOT / "results" / "extensions"
+    output = ROOT / "results" / "robustness"
     coverage_curves(config, ROOT / "results", output)
     aggregation_map(ROOT / "data" / "processed", output)
 

@@ -1,7 +1,7 @@
 import numpy as np
 
 from src.optimization import solve_mclp
-from src.run_extensions import greedy_mclp
+from src.run_robustness import greedy_mclp
 
 
 def test_greedy_skips_already_covered_demand():
