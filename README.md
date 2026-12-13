@@ -105,8 +105,8 @@ Set the public data portal Decoding key in `DATA_GO_KR_API_KEY` locally. Do not 
 .\.venv\Scripts\python.exe -m src.prepare_spatial
 .\.venv\Scripts\python.exe -m src.run_experiments
 .\.venv\Scripts\python.exe -m src.run_inventory_sensitivity
-.\.venv\Scripts\python.exe -m src.run_extensions
-.\.venv\Scripts\python.exe -m src.plot_extensions
+.\.venv\Scripts\python.exe -m src.run_robustness
+.\.venv\Scripts\python.exe -m src.plot_robustness
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 

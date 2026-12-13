@@ -1,4 +1,4 @@
-"""Extended checks for the Mapo pilot (added after the first report draft).
+"""Greedy baseline and robustness checks for the Mapo pilot.
 
 1. Greedy MCLP as a coverage-aware heuristic baseline.
 2. Candidate-pool ceiling: coverage if every candidate were installed.
@@ -88,7 +88,7 @@ def store_points(raw, boundary):
 def main():
     config = json.loads((ROOT / "config" / "experiment.json").read_text(encoding="utf-8"))
     processed, raw = ROOT / "data" / "processed", ROOT / "data" / "raw"
-    output = ROOT / "results" / "extensions"
+    output = ROOT / "results" / "robustness"
     output.mkdir(parents=True, exist_ok=True)
 
     grid, sites, facilities = inputs(processed)
