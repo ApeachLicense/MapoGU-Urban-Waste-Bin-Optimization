@@ -7,7 +7,7 @@ Demand-weighted public waste bin placement using geospatial analysis and the Max
 
 ## Research report
 
-- [최종 연구 보고서 (PDF)](MapoGU-Waste-Bin-Optimization-Report.pdf) — 23페이지, 연구 방법론·실험 결과·핵심 코드 부록.
+- [최종 연구 보고서 (PDF)](MapoGU-Waste-Bin-Optimization-Report.pdf) — 25페이지, 연구 방법론·실험 결과·핵심 코드 부록.
 
 ## Key results
 
